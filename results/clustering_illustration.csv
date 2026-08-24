@@ -1,0 +1,25 @@
+method,cluster_icc,cluster_size,n_clusters,horizon,rejections,repetitions,rejection_probability,alpha,data_generating_process,analysis_unit
+Peeking t-test,0.0,10,10,100,3900,10000,0.39,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Scale-invariant (c=2),0.0,10,10,100,241,10000,0.0241,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Universal inference (burn-in=10),0.0,10,10,100,84,10000,0.0084,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Grünwald safe t-test (delta=0.5),0.0,10,10,100,397,10000,0.0397,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Peeking t-test,0.02,10,10,100,4480,10000,0.448,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Scale-invariant (c=2),0.02,10,10,100,394,10000,0.0394,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Universal inference (burn-in=10),0.02,10,10,100,146,10000,0.0146,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Grünwald safe t-test (delta=0.5),0.02,10,10,100,628,10000,0.0628,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Peeking t-test,0.05,10,10,100,5260,10000,0.526,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Scale-invariant (c=2),0.05,10,10,100,718,10000,0.0718,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Universal inference (burn-in=10),0.05,10,10,100,247,10000,0.0247,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Grünwald safe t-test (delta=0.5),0.05,10,10,100,1036,10000,0.1036,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Peeking t-test,0.1,10,10,100,6348,10000,0.6348,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Scale-invariant (c=2),0.1,10,10,100,1391,10000,0.1391,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Universal inference (burn-in=10),0.1,10,10,100,536,10000,0.0536,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Grünwald safe t-test (delta=0.5),0.1,10,10,100,1774,10000,0.1774,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Peeking t-test,0.2,10,10,100,7828,10000,0.7828,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Scale-invariant (c=2),0.2,10,10,100,2806,10000,0.2806,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Universal inference (burn-in=10),0.2,10,10,100,1190,10000,0.119,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Grünwald safe t-test (delta=0.5),0.2,10,10,100,3302,10000,0.3302,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Peeking t-test,0.4,10,10,100,9240,10000,0.924,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Scale-invariant (c=2),0.4,10,10,100,5487,10000,0.5487,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Universal inference (burn-in=10),0.4,10,10,100,2438,10000,0.2438,0.05,"Gaussian random intercept; marginal N(0,1)",item
+Grünwald safe t-test (delta=0.5),0.4,10,10,100,5866,10000,0.5866,0.05,"Gaussian random intercept; marginal N(0,1)",item
